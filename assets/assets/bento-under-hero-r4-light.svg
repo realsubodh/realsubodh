@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="160" viewBox="0 0 632 160" role="img" aria-label="GitSkins Bento Row (keycap-rig + skill-radar)">
+  <title>GitSkins Bento Row</title>
+  <style>
+@keyframes kpress_wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t { 0%, 82%, 100% { transform: translateY(0px); } 88% { transform: translateY(2px); } }
+    .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-0 { animation: kpress_wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t 4.2s ease-in-out 0.2s infinite; }
+    .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-1 { animation: kpress_wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t 4.8s ease-in-out 1.6s infinite; }
+    .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-2 { animation: kpress_wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t 5.4s ease-in-out 3.1s infinite; }
+    @media (prefers-reduced-motion: reduce) { .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-0, .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-1, .kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-2 { animation: none !important; } }
+@keyframes rpls_wradar-swiss-bauhaus-pixel-light-c1-zip-under-hero-r3-l-1-radar-20pg7 { 0%, 100% { fill-opacity: 0.24; } 50% { fill-opacity: 0.38; } }
+    .rpoly-wradar-swiss-bauhaus-pixel-light-c1-zip-under-hero-r3-l-1-radar-20pg7 { animation: rpls_wradar-swiss-bauhaus-pixel-light-c1-zip-under-hero-r3-l-1-radar-20pg7 4.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .rpoly-wradar-swiss-bauhaus-pixel-light-c1-zip-under-hero-r3-l-1-radar-20pg7 { animation: none !important; } }
+  </style>
+  <g transform="translate(0, 0)">
+<rect x="0.5" y="0.5" width="417" height="159" fill="#FAF9F5" stroke="#0A0A0A" stroke-width="1"/>
+  <rect x="1" y="1" width="416" height="26" fill="#FFFFFF"/>
+  <line x1="0.5" y1="27.5" x2="417.5" y2="27.5" stroke="#0A0A0A" stroke-width="1"/>
+  <rect x="14" y="11" width="6" height="6" fill="#00A3CC" shape-rendering="crispEdges"/>
+  <text x="27" y="18" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" letter-spacing="0.4" fill="#0A0A0A">(daily rig)</text>
+  <text x="404" y="18" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#71717A">MECH KEYCAPS</text>
+  <rect x="16" y="39" width="386" height="89" fill="#7CC4FA" fill-opacity="0.55" stroke="#D4D4D8" stroke-width="0.9"/>
+  
+  <g class="kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-0">
+    <rect x="17" y="45" width="91" height="37" rx="2" fill="#174A99" stroke="#174A99" stroke-width="1"/>
+    <rect x="20" y="43" width="85" height="32" rx="1.5" fill="#2370E8" stroke="#174A99" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="25" y="61" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#FFFFFF">ESC</text>
+    <rect x="97" y="69" width="3" height="3" fill="#FFFFFF" fill-opacity="0.6" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <rect x="115" y="45" width="91" height="37" rx="2" fill="#BABABA" stroke="#0A0A0A" stroke-width="1"/>
+    <rect x="118" y="43" width="85" height="32" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="123" y="61" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#0A0A0A">VIM</text>
+    <rect x="195" y="69" width="3" height="3" fill="#00A3CC" fill-opacity="0.75" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <rect x="213" y="45" width="91" height="37" rx="2" fill="#BABABA" stroke="#0A0A0A" stroke-width="1"/>
+    <rect x="216" y="43" width="85" height="32" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="221" y="61" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#0A0A0A">RUST</text>
+    <rect x="293" y="69" width="3" height="3" fill="#00A3CC" fill-opacity="0.75" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <rect x="311" y="45" width="91" height="37" rx="2" fill="#BABABA" stroke="#0A0A0A" stroke-width="1"/>
+    <rect x="314" y="43" width="85" height="32" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="319" y="61" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#0A0A0A">TS</text>
+    <rect x="391" y="69" width="3" height="3" fill="#00A3CC" fill-opacity="0.75" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <rect x="17" y="89" width="91" height="37" rx="2" fill="#BABABA" stroke="#0A0A0A" stroke-width="1"/>
+    <rect x="20" y="87" width="85" height="32" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="25" y="105" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#0A0A0A">PY</text>
+    <rect x="97" y="113" width="3" height="3" fill="#00A3CC" fill-opacity="0.75" shape-rendering="crispEdges"/>
+  </g>
+  <g class="kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-2">
+    <rect x="115" y="89" width="91" height="37" rx="2" fill="#174A99" stroke="#174A99" stroke-width="1"/>
+    <rect x="118" y="87" width="85" height="32" rx="1.5" fill="#2370E8" stroke="#174A99" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="123" y="105" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#FFFFFF">AI</text>
+    <rect x="195" y="113" width="3" height="3" fill="#FFFFFF" fill-opacity="0.6" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <rect x="213" y="89" width="91" height="37" rx="2" fill="#BABABA" stroke="#0A0A0A" stroke-width="1"/>
+    <rect x="216" y="87" width="85" height="32" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="221" y="105" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#0A0A0A">GIT</text>
+    <rect x="293" y="113" width="3" height="3" fill="#00A3CC" fill-opacity="0.75" shape-rendering="crispEdges"/>
+  </g>
+  <g class="kpr-wkeys-swiss-bauhaus-pixel-light-c2-zip-under-hero-r3-l-0-keys-i114t-1">
+    <rect x="311" y="89" width="91" height="37" rx="2" fill="#174A99" stroke="#174A99" stroke-width="1"/>
+    <rect x="314" y="87" width="85" height="32" rx="1.5" fill="#2370E8" stroke="#174A99" stroke-opacity="0.45" stroke-width="0.7"/>
+    <text x="319" y="105" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.8" font-weight="800" fill="#FFFFFF">RET</text>
+    <rect x="391" y="113" width="3" height="3" fill="#FFFFFF" fill-opacity="0.6" shape-rendering="crispEdges"/>
+  </g>
+  <rect x="16" y="137" width="6" height="6" fill="#00A3CC" shape-rendering="crispEdges"/>
+  <text x="28" y="144" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9" font-weight="600" fill="#71717A">HHKB HYBRID · NEOVIM · GHOSTTY · MACOS</text>
+  </g>
+  <g transform="translate(428, 0)">
+<rect x="0.5" y="0.5" width="203" height="159" fill="#FAF9F5" stroke="#0A0A0A" stroke-width="1"/>
+  <rect x="1" y="1" width="202" height="26" fill="#FFFFFF"/>
+  <line x1="0.5" y1="27.5" x2="203.5" y2="27.5" stroke="#0A0A0A" stroke-width="1"/>
+  <rect x="14" y="11" width="6" height="6" fill="#00A3CC" shape-rendering="crispEdges"/>
+  <text x="27" y="18" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" letter-spacing="0.4" fill="#0A0A0A">(ability)</text>
+  <text x="190" y="18" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#71717A">6-AXIS</text>
+  <polygon points="102.0,81.8 112.6,87.9 112.6,100.1 102.0,106.3 91.4,100.1 91.4,87.9" fill="none" stroke="#D4D4D8" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <polygon points="102.0,70.2 122.6,82.1 122.6,105.9 102.0,117.8 81.4,105.9 81.4,82.1" fill="none" stroke="#D4D4D8" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <polygon points="102.0,59.0 132.3,76.5 132.3,111.5 102.0,129.0 71.7,111.5 71.7,76.5" fill="none" stroke="#D4D4D8" stroke-width="1.1"/>
+  <line x1="102.0" y1="94.0" x2="102.0" y2="59.0" stroke="#D4D4D8" stroke-width="0.7"/>
+  <line x1="102.0" y1="94.0" x2="132.3" y2="76.5" stroke="#D4D4D8" stroke-width="0.7"/>
+  <line x1="102.0" y1="94.0" x2="132.3" y2="111.5" stroke="#D4D4D8" stroke-width="0.7"/>
+  <line x1="102.0" y1="94.0" x2="102.0" y2="129.0" stroke="#D4D4D8" stroke-width="0.7"/>
+  <line x1="102.0" y1="94.0" x2="71.7" y2="111.5" stroke="#D4D4D8" stroke-width="0.7"/>
+  <line x1="102.0" y1="94.0" x2="71.7" y2="76.5" stroke="#D4D4D8" stroke-width="0.7"/>
+  <polygon class="rpoly-wradar-swiss-bauhaus-pixel-light-c1-zip-under-hero-r3-l-1-radar-20pg7" points="102.0,63.2 129.9,77.9 127.5,108.7 102.0,121.3 73.2,110.6 80.2,81.4" fill="#00A3CC" fill-opacity="0.26" stroke="#00A3CC" stroke-width="1.6"/>
+  <circle cx="102.0" cy="63.2" r="2.6" fill="#00A3CC" stroke="#FFFFFF" stroke-width="0.9"/>
+  <circle cx="129.9" cy="77.9" r="2.6" fill="#2370E8" stroke="#FFFFFF" stroke-width="0.9"/>
+  <circle cx="127.5" cy="108.7" r="2.6" fill="#00A3CC" stroke="#FFFFFF" stroke-width="0.9"/>
+  <circle cx="102.0" cy="121.3" r="2.6" fill="#2370E8" stroke="#FFFFFF" stroke-width="0.9"/>
+  <circle cx="73.2" cy="110.6" r="2.6" fill="#00A3CC" stroke="#FFFFFF" stroke-width="0.9"/>
+  <circle cx="80.2" cy="81.4" r="2.6" fill="#2370E8" stroke="#FFFFFF" stroke-width="0.9"/>
+  <text x="102.0" y="51.0" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">SYS</text>
+  <text x="141.8" y="74.0" text-anchor="start" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">AI</text>
+  <text x="141.8" y="120.0" text-anchor="start" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">UI</text>
+  <text x="102.0" y="143.0" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">INFRA</text>
+  <text x="62.2" y="120.0" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">OSS</text>
+  <text x="62.2" y="74.0" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="7.6" font-weight="700" fill="#3F3F46">HW</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="Coding Rhythm — EVENING CODER">
+  <title>Coding Rhythm — EVENING CODER</title>
+  
+  <rect x="0.5" y="0.5" width="417" height="159" fill="#101115" stroke="#2E313D" stroke-width="1"/>
+  <rect x="1" y="1" width="416" height="26" fill="#16181F"/>
+  <line x1="0.5" y1="27.5" x2="417.5" y2="27.5" stroke="#2E313D" stroke-width="1"/>
+  <rect x="14" y="11" width="6" height="6" fill="#38BDF8" shape-rendering="crispEdges"/>
+  <text x="27" y="18" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" letter-spacing="0.4" fill="#F4F4F6">(coding rhythm)</text>
+  <text x="404" y="18" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#7C8091">UTC+8 · PEAK 21:00</text>
+  <text x="16" y="52" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="14.5" font-weight="800" fill="#F4F4F6">Commit Cadence</text>
+  <rect x="313" y="39" width="89" height="18" fill="#38BDF8"/>
+  <text x="357.5" y="51" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9" font-weight="700" fill="#0A0A0A">EVENING CODER</text>
+  <line x1="16" y1="117.5" x2="402" y2="117.5" stroke="#2E313D" stroke-width="1"/>
+  <rect x="17.5" y="107.7" width="13.1" height="8.3" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="33.6" y="111.8" width="13.1" height="4.2" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="49.7" y="112.0" width="13.1" height="4.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="65.8" y="112.0" width="13.1" height="4.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="81.8" y="112.0" width="13.1" height="4.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="97.9" y="112.0" width="13.1" height="4.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="114.0" y="111.8" width="13.1" height="4.2" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="130.1" y="107.7" width="13.1" height="8.3" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="146.2" y="101.4" width="13.1" height="14.6" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="162.3" y="95.2" width="13.1" height="20.8" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="178.3" y="91.0" width="13.1" height="25.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="194.4" y="95.2" width="13.1" height="20.8" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="210.5" y="97.3" width="13.1" height="18.8" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="226.6" y="91.0" width="13.1" height="25.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="242.7" y="86.8" width="13.1" height="29.2" fill="#60A5FA" shape-rendering="crispEdges"/>
+  <rect x="258.8" y="91.0" width="13.1" height="25.0" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="274.8" y="95.2" width="13.1" height="20.8" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="290.9" y="97.3" width="13.1" height="18.8" fill="#232631" shape-rendering="crispEdges"/>
+  <rect x="307.0" y="86.8" width="13.1" height="29.2" fill="#60A5FA" shape-rendering="crispEdges"/>
+  <rect x="323.1" y="78.5" width="13.1" height="37.5" fill="#60A5FA" shape-rendering="crispEdges"/>
+  <rect x="339.2" y="70.2" width="13.1" height="45.8" fill="#60A5FA" shape-rendering="crispEdges"/>
+  <rect x="355.3" y="66.0" width="13.1" height="50.0" fill="#38BDF8" shape-rendering="crispEdges"/>
+  <rect x="371.3" y="78.5" width="13.1" height="37.5" fill="#60A5FA" shape-rendering="crispEdges"/>
+  <rect x="387.4" y="93.1" width="13.1" height="22.9" fill="#232631" shape-rendering="crispEdges"/>
+  <text x="16.0" y="134" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#7C8091">06-12 <tspan font-weight="700" fill="#F4F4F6">20%</tspan></text>
+  <text x="112.5" y="134" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#7C8091">12-18 <tspan font-weight="700" fill="#F4F4F6">29%</tspan></text>
+  <text x="209.0" y="134" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#7C8091">18-24 <tspan font-weight="700" fill="#F4F4F6">44%</tspan></text>
+  <text x="305.5" y="134" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#7C8091">00-06 <tspan font-weight="700" fill="#F4F4F6">7%</tspan></text>
+</svg>
